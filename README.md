@@ -39,4 +39,4 @@ python -m unittest discover -s tests -v
 
 Для запуска ноутбуков нужны учебные датасеты, не включённые в репозиторий. Укажите `DATA_DIR` и откройте соответствующий ноутбук; список файлов и оговорки приведены в методологии.
 
-Другие проекты автора: [Computer Vision](https://github.com/Dasein46/My_projects) · [Olist: SQL и Power BI](https://github.com/Dasein46/olist-analysis) · [Маркетплейс: DataLens](https://github.com/Dasein46/marketplace-inventory-analysis).
+Другие проекты автора: [Computer Vision](https://github.com/Dasein46/computer-vision-projects) · [Olist: SQL и Power BI](https://github.com/Dasein46/olist-analysis) · [Маркетплейс: DataLens](https://github.com/Dasein46/marketplace-inventory-analysis).
